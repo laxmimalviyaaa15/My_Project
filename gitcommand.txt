@@ -1,0 +1,13 @@
+1.cd-(change directory) 
+. used to move from one folder to another
+. example: cd project - opens the project folder
+
+2.tounch-(create file)
+. used to create a new empty file.
+. example: touch index.html - creates an HTML file.
+
+3.mkdir-(make directory)
+. used to create a new folder ( directory)
+. example: mkdir Project - creates a folder
+ named project.
+
